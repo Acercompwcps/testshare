@@ -1,4 +1,4 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="H.)3qt*oRokq^6c.u1hh" x="0" y="0"><statement name="HANDLER"><block type="gamesetbackgroundimage" id="d`He{sO^ZtObi%E[SM{@"><value name="img"><shadow type="background_image_picker" id="(uK4DLl!jM=qe5uC^`de"><field name="img">img`
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="{o$*0mBRfU8k[j7B54(S">mySprite</variable><variable type="KIND_SpriteKind" id="k@}OS@|sl(JUphf?0}K!">Player</variable><variable type="KIND_SpriteKind" id="Wt6FFS,`nPYx)MR!NRp`">Projectile</variable><variable type="KIND_SpriteKind" id="(}Wgq3F!mmU`8]Q|X#Q(">Food</variable><variable type="KIND_SpriteKind" id=";Zl2?-2:{TLd2a]J%oit">Enemy</variable></variables><block type="pxt-on-start" id="H.)3qt*oRokq^6c.u1hh" x="14" y="49"><statement name="HANDLER"><block type="gamesetbackgroundimage" id="d`He{sO^ZtObi%E[SM{@"><value name="img"><shadow type="background_image_picker" id="(uK4DLl!jM=qe5uC^`de"><field name="img">img`
 .............................................................................................................99......ffff.......................................
 ..............................ddddddd......................................................fffffffffffff..999.fffffff99..f......................................
 .............................d.......ddddddd..................555...fffffffffffffffffffffff............fffffff9...eeeee...f.....................................
@@ -119,4 +119,21 @@
 ............55.......555.................................................................ee...eeeed.............................................................
 ..............5..5555......................................................................eee..................................................................
 ...............55...............................................................................................................................................
-`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value></block></statement></block></xml>
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="variables_set" id=",v=x#wc]og=xEs_[Gqsl"><field name="VAR" id="{o$*0mBRfU8k[j7B54(S">mySprite</field><value name="VALUE"><shadow type="math_number" id="o3Z*bvvrb6mT0XV62NNG"><field name="NUM">0</field></shadow><block type="spritescreate" id="fgbGDIC1!n1I4kX9d:}:"><value name="img"><shadow type="screen_image_picker" id="afR+eVaA,(?or+Oh1yM["><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="RBoH}yVEeAvjr9cJw%-["><field name="MEMBER">Player</field></shadow></value></block></value></block></next></block></statement></block></xml>
