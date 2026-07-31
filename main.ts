@@ -138,3 +138,4 @@ let mySprite = sprites.create(img`
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
     `, SpriteKind.Player)
+music.play(music.stringPlayable("- - - G G G - - ", 120), music.PlaybackMode.UntilDone)
